@@ -265,6 +265,67 @@ l'Amii à Edmonton, où travaille Richard Sutton, l'auteur de la
 
 {{< image src="/images/module3/laureats-turing-2018.jpg" alt="Trois portraits côte à côte. À gauche, Geoffrey Hinton, un homme aux cheveux gris en chemise claire, sur une scène. Au centre, Yoshua Bengio, un homme aux cheveux gris et à la barbe courte, en pull bordeaux, les bras croisés. À droite, Yann Le Cun, un homme à lunettes, qui parle derrière un ordinateur portable." title="Geoffrey Hinton, Yoshua Bengio et Yann Le Cun, lauréats du prix Turing 2018 (photos : Ramsey Cardy / Collision via Sportsfile, CC BY 2.0 ; Maryse Boyce, CC BY 4.0 ; Jérémy Barande, CC BY-SA 2.0 ; Wikimedia Commons)." loading="lazy" >}}
 
+## À qui revient le mérite ?
+
+Le prix Turing 2018 a un critique constant, l'informaticien allemand **Jürgen
+Schmidhuber**. Directeur scientifique de l'institut IDSIA, à Lugano, en Suisse, depuis
+1995, puis directeur de l'initiative en IA de l'université KAUST, en Arabie saoudite,
+depuis 2021, il est le coauteur, avec Sepp Hochreiter, du
+[LSTM](docs/module3/60-reseaux-recurrents/#le-lstm-une-mémoire-à-portes) (1997), l'un
+des réseaux les plus utilisés avant le transformer. Depuis 2015, il soutient que
+l'histoire de l'apprentissage profond, telle que la racontent Hinton, Bengio et Le Cun,
+oublie ses véritables pionniers, et souvent son propre laboratoire. Ses revendications
+portent sur presque toutes les étapes du domaine.
+
+- **Les premiers réseaux profonds et la rétropropagation.** En 2015, il reproche à
+  l'article de synthèse des trois chercheurs, paru dans *Nature*, de ne pas citer les
+  Soviétiques Alexeï Ivakhnenko et Valentin Lapa, qui entraînent des réseaux à
+  plusieurs couches dès 1965, ni Seppo Linnainmaa, qui décrit en 1970 la méthode
+  générale dont la [rétropropagation](docs/module3/30-entrainer-un-reseau/#1986) est un
+  cas particulier.
+- **Les réseaux antagonistes génératifs.** En décembre 2016, à la conférence NIPS, à
+  Barcelone, il intervient pendant le tutoriel d'Ian Goodfellow sur les
+  [GAN](docs/module4/20-quatre-facons-de-generer/#le-faussaire-et-lexpert-les-réseaux-antagonistes-génératifs)
+  pour souligner leur ressemblance avec ses travaux de 1990 et de 1991, où deux réseaux
+  s'opposent déjà. Goodfellow répond que ces réseaux s'opposent, mais ne génèrent pas de
+  données.
+- **ResNet.** Il présente les [raccourcis](docs/module3/50-reseaux-convolutifs/#après-2012)
+  de ResNet (décembre 2015) comme une variante de ses réseaux *Highway*, publiés sept
+  mois plus tôt.
+- **Le transformer.** En 2021, son équipe montre qu'une version simplifiée du
+  [transformer](docs/module3/70-attention-transformer/#le-transformer), dite à attention
+  linéaire, équivaut à des réseaux qu'il proposait en 1991. Le transformer de 2017
+  utilise cependant une autre forme d'attention.
+- **Le modèle de langage neuronal.** Il affirme que le
+  [modèle de 2003](docs/module4/50-predire-le-mot-suivant/#généraliser-les-modèles-neuronaux)
+  de Bengio et de ses coauteurs, dont l'auteur de ce cours, reprend les idées d'un
+  modèle neuronal de compression de texte qu'il a présenté en 1995.
+- **Le prix Nobel.** En décembre 2024, il qualifie le prix Nobel de physique de Hinton
+  et Hopfield de « prix pour le plagiat », en rappelant notamment que le Japonais
+  Shun'ichi Amari avait publié dès 1972 un réseau semblable à celui de Hopfield (1982).
+
+Les intéressés répondent rarement. En 2016, dans un portrait que le *New York Times*
+consacre à Schmidhuber, Yann Le Cun l'accuse d'être « obsédé par la reconnaissance » et
+de revendiquer un mérite qui ne lui revient pas « pour de très nombreuses choses ». En
+2020, Geoffrey Hinton répond qu'il n'a jamais prétendu avoir inventé la
+rétropropagation, son apport ayant été de montrer qu'elle permet à un réseau
+d'apprendre des caractéristiques utiles, et refuse de prolonger le débat.
+
+Certaines revendications de Schmidhuber sont largement admises : le rôle de Linnainmaa,
+que le document scientifique du comité Nobel cite lui-même, l'antériorité des réseaux
+*Highway* sur ResNet, ou celle d'Amari sur Hopfield. D'autres sont plus discutées, comme
+l'idée que les GAN ou le transformer existaient déjà en 1991, parce qu'une ressemblance
+formelle, reconnue après coup, ne fait pas une invention. Une partie de ses arguments
+vient d'ailleurs de ses propres rapports techniques, où il défend sa position.
+
+La controverse illustre une difficulté générale de l'histoire des sciences. Une idée est
+souvent proposée plusieurs fois, sous des formes et dans des vocabulaires différents,
+comme la rétropropagation, [découverte à plusieurs reprises](docs/module3/30-entrainer-un-reseau/#1986)
+entre 1970 et 1986. Le mérite tend à revenir à ceux qui la font fonctionner à grande
+échelle et la font adopter, plus qu'au premier qui l'a écrite. Le sociologue Robert
+Merton a appelé **effet Matthieu** (*Matthew effect*), en 1968, la tendance du crédit
+scientifique à aller aux chercheurs déjà reconnus.
+
 ## La leçon amère
 
 La [fin du Module 2](docs/module2/80-trois-facons-d-apprendre/#un-même-squelette-dun-bout-à-lautre)
