@@ -8,3 +8,8 @@
   (serveur local :1313 en marche) doit donner 0 lien cassé.
 - Pour une réécriture de style : `uv run scripts/verifier_invariants.py <fichiers>`
   (titres, liens, shortcodes, code, formules inchangés).
+- Après tout ajout de prose qui nomme une personne : ajouter la personne à
+  `scripts/data/personnes.txt` au besoin, puis `uv run scripts/gen_personnes.py`
+  (régénère la page « Personnes mentionnées »).
+- Tout changement visible pour les étudiants s'inscrit dans le journal
+  (`content/docs/17-journal.md`), sous la date du jour.

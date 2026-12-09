@@ -1,0 +1,382 @@
+# Personnes mentionnées dans le cours, pour scripts/gen_personnes.py.
+#
+# Une ligne par personne : « Nom, Prénom », suivi d'options séparées par « | » :
+#   *            le nom seul est cherché dans tout le cours (sinon : seulement dans
+#                les pages où le nom complet apparaît)
+#   -            le nom seul n'est jamais cherché (nom trop ambigu)
+#   =Forme       une autre forme complète du nom (« =Fei-Fei Li »)
+#   ~Nom         le nom seul à chercher, s'il diffère de la partie avant la virgule
+#   !regex       exclusion : une mention comprise dans ce motif ne compte pas
+# Une ligne sans virgule (« Platon ») désigne une personne connue sous un seul nom.
+# Les crédits photo et les attributs des images ne sont pas lus.
+
+Abelson, Robert
+Acemoglu, Daron | *
+Adams, Douglas
+Aizerman, Mark
+Alexander, Scott | -
+Allen, Jason M. | =Jason Allen | -
+Alon, Noga
+Alpöge, Levent
+Altman, Sam | *
+Amara, Roy
+Amari, Shun'ichi | *
+Amodei, Dario | *
+Anderson, Chris
+Andreessen, Marc
+Angrist, Joshua
+Asimov, Isaac | *
+Askell, Amanda
+Austin, John
+Baars, Bernard
+Bahdanau, Dzmitry | *
+Baker, David
+Baldi, Pierre
+Bankman-Fried, Sam
+Bannon, Steve
+Baum, Leonard
+Benacerraf, Paul
+Bender, Emily | =Emily M. Bender | *
+Bengio, Yoshua | *
+Bergen, Benjamin
+Berners-Lee, Tim
+Bezos, Jeff
+Biden, Joe
+Birch, Jonathan
+Blackmore, Susan
+Block, Ned | -
+Bloom, Benjamin
+Boltzmann, Ludwig | -
+Bolukbasi, Tolga
+Boser, Bernhard
+Bostrom, Nick | *
+Bottou, Léon
+Box, George | -
+Breiman, Leo | *
+Brockman, Greg
+Bruegel, Pieter
+Buciluă, Cristian | =Buciluă
+Buckmaster, Tristan
+Buolamwini, Joy | *
+Buzzard, Kevin
+Cammarata, Nick
+Cappelen, Herman
+Card, David | -
+Carney, Mark
+Caron, Mathilde
+Caruana, Rich
+Chalmers, David | *
+Chater, Nick | *
+Cheetham, Anthony
+Chen, Ting | -
+Chesney, Robert
+Cheung, Brian
+Cho, Kyunghyun
+Chollet, François | *
+Chomsky, Noam | *
+Christiano, Paul
+Church, Alonzo | -
+Citron, Danielle
+Clarke, Arthur C. | =Arthur Clarke
+Coelho Mollo, Dimitri
+Cohen, Neal
+Colby, Kenneth
+Cortes, Corinna
+Crockett, Molly
+Cruise, Tom
+Dean, Jeff | *
+Dehaene, Stanislas | *
+Dennett, Daniel | *
+Deutsch, David
+Dever, Josh
+Dhariwal, Prafulla
+Drake
+Ducharme, Réjean
+Erdős, Paul
+Fedorenko, Evelina
+Feferman, Solomon
+Feynman, Richard
+Firth, John Rupert | ~Firth
+Fish, Kyle | -
+Fix, Evelyn | -
+Fodor, Jerry
+Fournes, Maxime
+Frankish, Keith
+Frey, Carl Benedikt | ~Frey
+Fukushima, Kunihiko
+Furman, Jason
+Galton, Francis
+Gates, Bill | -
+Gatys, Leon
+Gauss, Carl Friedrich | =Gauss
+Gazzaniga, Michael | *
+Gebru, Timnit | *
+Geirhos, Robert
+Geraci, Robert
+Gibson, Edward
+Gibson, William
+Gödel, Kurt | * | !machines? de Gödel | !Darwin Gödel Machine
+Godfrey-Smith, Peter
+Goertzel, Ben
+Gogh, Vincent van | =Van Gogh | -
+Goldberg, Yoav
+Gomez, Aidan
+Goodfellow, Ian | *
+Gowers, Timothy
+Graham, Paul
+Graves, Alex
+Grice, Paul
+Gubrud, Mark
+Guestrin, Carlos
+Guterres, António
+Guyon, Isabelle
+Ha, David | -
+Haffner, Patrick
+Hairer, Martin
+Hall, Lars
+Hameroff, Stuart
+Hanson, Robin
+Harnad, Stevan | *
+Harris, Zellig
+Hassabis, Demis | *
+Hebb, Donald | *
+Heinlein, Robert
+Hendrycks, Dan | *
+Hill, Felix | -
+Hinton, Geoffrey | *
+Hippel, Paul von | =Paul von Hippel | ~von Hippel
+Hiscott, Laura
+Ho, Jonathan | -
+Hochreiter, Sepp | *
+Hodges, Joseph
+Hofstadter, Douglas | *
+Hooker, Sara
+Hopfield, John | * | !réseaux? de Hopfield
+Hornik, Kurt
+Horvitz, Eric
+Hotte, Richard
+Huang, Jensen
+Hubel, David
+Hubinger, Evan
+Huh, Minyoung
+Hutter, Marcus
+Imbens, Guido
+Isola, Phillip
+Ivakhnenko, Alexeï
+Jackson, Frank
+Jain, Ajay
+Jauvin, Christian
+Jelinek, Frederick | *
+Jennings, Ken
+Jevons, William Stanley | ~Jevons
+Jezos, Beff
+Johansson, Petter
+Johansson, Scarlett
+Jolicoeur-Martineau, Alexia
+Jones, Cameron
+Jonze, Spike
+Jordan, Michael | -
+Jumper, John
+Kaplan, Jared
+Kapoor, Sayash | *
+Karpathy, Andrej | *
+Kasparov, Garry | ~Kasparov | *
+Katz, Slava
+Khan, Lina | -
+Khan, Sal | =Salman Khan
+Kingma, Diederik
+Kirkpatrick, James
+Knoop, Mike
+Kokotajlo, Daniel
+Koller, Alexander
+Krakauer, David
+Krizhevsky, Alex | *
+Kubrick, Stanley
+Kurzweil, Ray | *
+Kuyda, Eugenia
+Land, Nick | -
+Lapa, Valentin
+Laplace, Pierre-Simon | =Laplace
+Le Cun, Yann | *
+Le, Quoc | =Quoc Le | -
+LeBrun, Alexandre
+LeDoux, Joseph
+Legendre, Adrien-Marie | =Legendre
+Legg, Shane
+Lemire, Daniel
+Lemoine, Blake | *
+Lenat, Douglas | *
+Léon XIII
+Léon XIV | =pape Léon XIV
+Levine, Joseph
+Levy, Omer
+Lewis, Patrick
+Li, Fei-Fei | =Fei-Fei Li | -
+Li, Kenneth | -
+Linnainmaa, Seppo | *
+Lucas, John | *
+MacAskill, Will | =William MacAskill
+Malkov, Yury
+Mansimov, Elman
+Marcus, Gary | *
+Markov, Andreï | -
+Matthias, Andreas
+McCallum, Andrew
+McCarthy, John | *
+McClelland, James
+McCloskey, Michael
+McCorduck, Pamela
+McCulloch, Warren | *
+McIlroy, Doug
+McMillan-Major, Angelina
+McNaughton, Bruce
+Merton, Robert
+Mikolov, Tomas | =Tomáš Mikolov
+Millière, Raphaël
+Milner, Peter
+Milner, Robin
+Minsky, Marvin | *
+Mitchell, Margaret | -
+Mitchell, Melanie
+Miyazaki, Hayao
+Moravec, Hans | *
+Mordvintsev, Alexander
+More, Max | -
+Moskovitz, Dustin
+Moura, Leonardo de | =Leonardo de Moura | ~de Moura
+Mudd, Harry
+Musk, Elon | *
+Naccache, Lionel
+Nadella, Satya
+Nagel, Thomas | *
+Nanda, Neel
+Narayanan, Arvind | *
+Nash, John
+Neumann, John von | =John von Neumann | =Von Neumann | ~von Neumann | *
+Newell, Allen
+Neyman, Jerzy
+Ng, Andrew | -
+Nichol, Alex
+Niculescu-Mizil, Alexandru
+Nisbett, Richard
+Nolan, Christopher
+O'Reilly, Randall
+Olah, Chris | =Christopher Olah | *
+Ord, Toby
+Osborne, Michael
+Osbourne, Ozzy
+Ouyang, Long
+Page, Larry | -
+Papert, Seymour
+Pearl, Judea | *
+Pearson, Egon | -
+Pearson, Karl | -
+Penadés, José
+Penrose, Roger | * | !Orch-OR de Penrose
+Pereira, Fernando
+Pfeiffer, Mary Lee
+Pfungst, Oskar
+Piantadosi, Steven
+Pichai, Sundar
+Pinker, Steven
+Pitts, Walter
+Platon
+Power, Alethea
+Putnam, Hilary
+Quillian, Ross
+Raine, Adam
+Ribeiro, Marco
+Ritchie, Dennis
+Rochester, Nathaniel
+Rosenblatt, Frank | *
+Rumelhart, David | *
+Russell, Bertrand | *
+Rutter, Brad
+Salimans, Tim
+Salton, Gerard
+Salus, Peter
+Sanders, Bernie
+Sanderson, Grant
+Schaeffer, Rylan
+Schank, Roger
+Schmidhuber, Jürgen | *
+Schölkopf, Bernhard
+Scholze, Peter
+Schubert, Ludwig
+Searle, John | *
+Sedol, Lee | =Lee Sedol | -
+Selfridge, Oliver
+Sennrich, Rico
+Seshadri, Ram
+Seth, Anil
+Shannon, Claude | *
+Shlens, Jonathon
+Shortliffe, Edward
+Simon, Herbert | -
+Singer, Peter | -
+Singh, Sameer
+Soares, Nate
+Socrate
+Sohl-Dickstein, Jascha
+Solomon, Evan
+Solomonoff, Ray
+Spärck Jones, Karen
+Spelke, Elizabeth
+Stafford, Tom
+Stallman, Richard
+Stevenson, Charles
+Strassen, Volker
+Suleyman, Mustafa | *
+Sutskever, Ilya | *
+Sutton, Richard | *
+Szegedy, Christian
+Tao, Terence
+Tchervonenkis, Alexeï
+Tegmark, Max
+Tesauro, Gerald
+Tesler, Larry
+The Weeknd
+Thiel, Peter
+Thompson, Ken
+Tononi, Giulio
+Torres, Émile P. | =Émile Torres
+Torvalds, Linus
+Troscianko, Emily
+Trump, Donald
+Tuna, Cari
+Turing, Alan | * | !prix Turing | !Institut Alan Turing | !The Imitation Game
+Tyka, Mike
+Udrescu, Silviu-Marian
+Ulam, Stanislaw
+van der Maaten, Laurens
+Vapnik, Vladimir | *
+Vaswani, Ashish
+Verdon, Guillaume
+Verne, Jules
+Viazovska, Maryna
+Vincent, Pascal | -
+Vinge, Vernor
+Vinyals, Oriol | *
+Viterbi, Andrew | !algorithme de Viterbi
+Wang, Tongzhou
+Weaver, Warren
+Wei, Jason
+Weizenbaum, Joseph | *
+Welling, Max
+Werbos, Paul | *
+Whitehead, Alfred North | *
+Wiener, Norbert | *
+Wiesel, Torsten
+Wiles, Andrew
+Williams, Robert | -
+Williams, Ronald | -
+Willison, Simon
+Wilson, Timothy | -
+Winograd, Terry | * | !schémas? de Winograd | !Winograd Schema
+Wittgenstein, Ludwig | *
+Yampolskiy, Roman
+Yashunin, Dmitry
+Yudkowsky, Eliezer | *
+Zadeh, Lotfi
+Zelazny, Roger
+Zelensky, Volodymyr
