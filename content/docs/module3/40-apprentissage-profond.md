@@ -304,6 +304,10 @@ portent sur presque toutes les étapes du domaine.
   et Hopfield de « prix pour le plagiat », en rappelant notamment que le Japonais
   Shun'ichi Amari avait publié dès 1972 un réseau semblable à celui de Hopfield (1982).
 
+{{< image src="/images/module3/portraits/schmidhuber.jpg" alt="Portrait de Jürgen Schmidhuber." title="Jürgen Schmidhuber en 2017." class="portrait" loading="lazy" >}}
+
+<p class="image-credit">Jürgen Schmidhuber en 2017, au sommet AI for Good de l'UIT, à Genève. Photo : ITU/R. Farrell, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</p>
+
 Les intéressés répondent rarement. En 2016, dans un portrait que le *New York Times*
 consacre à Schmidhuber, Yann Le Cun l'accuse d'être « obsédé par la reconnaissance » et
 de revendiquer un mérite qui ne lui revient pas « pour de très nombreuses choses ». En
